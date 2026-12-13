@@ -77,21 +77,6 @@ src/
 
 ---
 
-## Running Locally
-
-```powershell
-npm install
-npm run dev
-```
-
-### Scripts
-
-- `npm run dev` — Start the Vite development server
-- `npm run build` — Build production assets into `dist/`
-- `npm run lint` — Run `oxlint` checks
-
----
-
 ## Current Phase Notes (Frontend Only)
 
 - Product catalogs, cart, wishlist, newsletter, checkout, account profile, and custom jacket requests run on local mock data and `localStorage`.
