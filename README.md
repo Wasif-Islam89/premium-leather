@@ -55,28 +55,6 @@ src/
     formatters.js          # Currency & category title formatting helpers
 ```
 
----
-
-## Routes
-
-| Route | Description |
-| :--- | :--- |
-| `/` | Homepage (Hero, Leather Jackets, 5-image Men & Women Lookbook Grid, Leather Goods, New Arrivals, Craftsmanship, Newsletter) |
-| `/men-leather` | All 10 Men's Leather jackets (3 per row) |
-| `/men-leather/:category` | Filtered Men's category (`biker-jackets`, `bomber-jackets`, `cafe-racer-jackets`, `aviator-jackets`) |
-| `/women-leather` | All 10 Women's Leather jackets (3 per row) |
-| `/women-leather/:category` | Filtered Women's category (`biker-jackets`, `cropped-leather-jackets`, `bomber-jackets`, `moto-jackets`, `cafe-racer-jackets`, `aviator-jackets`) |
-| `/leather-goods` | All Leather Goods (3 per row) |
-| `/leather-goods/:category` | Filtered Leather Goods (`handbags`, `wallets`, `belts`, `travel-bags`, `cardholders`) |
-| `/product/:id` | Reusable dynamic Product Details page with multi-view gallery, color/size selectors, Size Guide modal & accordions |
-| `/custom-jackets` | 7-step Custom Sizes Jackets studio with measurement guide & live summary |
-| `/search` | Catalog search & gender filter |
-| `/wishlist` | Saved wishlist items |
-| `/cart` | Shopping bag & order summary |
-| `/account` | Customer Auth & My Account Dashboard (Sign In, OTP Verification, Create Account, Overview, My Orders, Order Details, My Profile, My Addresses, Account Settings) |
-
----
-
 ## Current Phase Notes (Frontend Only)
 
 - Product catalogs, cart, wishlist, newsletter, checkout, account profile, and custom jacket requests run on local mock data and `localStorage`.
